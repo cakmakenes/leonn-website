@@ -15,8 +15,8 @@ export default function SiteFooter() {
   return (
     <footer className={styles.footer}>
       <nav className={styles.links} aria-label="Weitere Links">
-        <Link href="/impressum">Impressum</Link>
-        <Link href="/#hours">Öffnungszeiten</Link>
+        <Link href="/impressum" prefetch={false}>Impressum</Link>
+        <Link href="/#hours" prefetch={false}>Öffnungszeiten</Link>
       </nav>
 
       <address className={styles.address}>
