@@ -61,7 +61,7 @@ export default function Navbar() {
           </button>
           
           <div className={styles.logoWrapper}>
-            <Link href="/" aria-label="Leonn Restaurant Startseite">
+            <Link href="/" prefetch={false} aria-label="Leonn Restaurant Startseite">
               <LogoFull className={styles.svgLogo} />
             </Link>
           </div>
@@ -83,7 +83,8 @@ export default function Navbar() {
           {menuItems.map((item) => (
             <Link 
               key={item.name}
-              href={item.href} 
+              href={item.href}
+              prefetch={false}
               className={styles.link}
               onClick={() => setIsOpen(false)}
             >

@@ -19,7 +19,7 @@ export default function BottomBar() {
       <a href={CONTACT.instagramUrl} target="_blank" rel="noreferrer" aria-label="Instagram">
         <InstagramIcon size={24} />
       </a>
-      <Link href="/menu" aria-label="Speisekarte">
+      <Link href="/menu" prefetch={false} aria-label="Speisekarte">
         <UtensilsCrossed size={24} />
       </Link>
     </nav>
